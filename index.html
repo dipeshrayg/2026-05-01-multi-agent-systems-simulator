@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Agent Systems Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Multi-Agent Systems Simulator</h1>
+  </header>
+
+  <main>
+    <section id="controls">
+      <div class="control">
+        <label for="agent-count">Number of Agents:</label>
+        <input type="range" id="agent-count" min="10" max="500" value="100">
+        <span id="agent-count-value">100</span>
+      </div>
+      <div class="control">
+        <label for="interaction-rules">Interaction Rule Set:</label>
+        <select id="interaction-rules">
+          <option value="flocking">Flocking</option>
+          <option value="resource-collection">Resource Collection</option>
+        </select>
+      </div>
+      <button id="start-pause-btn">Start Simulation</button>
+    </section>
+
+    <section id="canvas-container">
+      <canvas id="simulation-canvas" width="800" height="600"></canvas>
+    </section>
+
+    <section id="charts">
+      <canvas id="metrics-chart"></canvas>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.3.0/dist/chart.umd.js"></script>
+  <script src="simulation-engine.js"></script>
+  <script src="rendering-engine.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
